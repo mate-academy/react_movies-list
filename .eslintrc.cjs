@@ -4,6 +4,7 @@ module.exports = {
     es2024: true,
   },
   extends: [
+    '@mate-academy/eslint-config-react-typescript',
     'plugin:react/recommended',
     "plugin:react-hooks/recommended",
     'airbnb-typescript',
